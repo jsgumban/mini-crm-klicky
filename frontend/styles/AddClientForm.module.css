@@ -1,18 +1,12 @@
 .formContainer {
   background: #f8f9fa;
-  border: 1px solid #e9ecef;
-  border-radius: 8px;
-  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 1.5rem;
   margin-bottom: 2rem;
-  max-width: 500px;
+  max-width: 400px;
   margin-left: auto;
   margin-right: auto;
-}
-
-.formContainer h3 {
-  margin: 0 0 1.5rem 0;
-  color: #333;
-  text-align: center;
 }
 
 .form {
@@ -21,29 +15,16 @@
   gap: 1rem;
 }
 
-.field {
-  display: flex;
-  flex-direction: column;
-}
-
 .field label {
   margin-bottom: 0.5rem;
-  color: #333;
-  font-weight: 500;
+  display: block;
 }
 
 .field input {
-  padding: 12px;
+  padding: 8px;
   border: 1px solid #ddd;
   border-radius: 4px;
-  font-size: 16px;
-  transition: border-color 0.2s;
-}
-
-.field input:focus {
-  outline: none;
-  border-color: #0070f3;
-  box-shadow: 0 0 0 2px rgba(0, 112, 243, 0.1);
+  width: 100%;
 }
 
 .actions {
@@ -57,15 +38,9 @@
   background: #28a745;
   color: white;
   border: none;
-  padding: 12px;
+  padding: 8px;
   border-radius: 4px;
-  font-size: 16px;
   cursor: pointer;
-  transition: background-color 0.2s;
-}
-
-.submitButton:hover {
-  background: #218838;
 }
 
 .cancelButton {
@@ -73,13 +48,7 @@
   background: #6c757d;
   color: white;
   border: none;
-  padding: 12px;
+  padding: 8px;
   border-radius: 4px;
-  font-size: 16px;
   cursor: pointer;
-  transition: background-color 0.2s;
-}
-
-.cancelButton:hover {
-  background: #5a6268;
 }

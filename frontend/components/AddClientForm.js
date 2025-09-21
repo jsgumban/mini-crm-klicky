@@ -22,6 +22,11 @@ export default function AddClientForm({ onSubmit, onCancel }) {
       return;
     }
 
+    if (!/^\d+$/.test(formData.phone.trim())) {
+      alert('Phone number must contain only numbers');
+      return;
+    }
+
     onSubmit(formData);
     setFormData({ name: '', phone: '' });
   };
@@ -51,7 +56,8 @@ export default function AddClientForm({ onSubmit, onCancel }) {
             name="phone"
             value={formData.phone}
             onChange={handleChange}
-            placeholder="Enter phone number"
+            placeholder="Enter phone number (numbers only)"
+            pattern="[0-9]+"
             required
           />
         </div>
